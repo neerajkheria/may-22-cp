@@ -1,0 +1,249 @@
+[
+  {
+    "id": "T001",
+    "category": "coverage_qa",
+    "question": "Does the Corporate Shield policy cover escape of water damage to office contents?",
+    "expected_answer": "Yes, escape of water from pipes or appliances is a covered peril under both buildings and contents insurance in all ProShield tiers.",
+    "trigger_reflection": false,
+    "doc_type": "property"
+  },
+  {
+    "id": "T002",
+    "category": "coverage_qa",
+    "question": "What is the compulsory minimum Employers' Liability limit under UK law?",
+    "expected_answer": "The Employers' Liability (Compulsory Insurance) Act 1969 requires a minimum of £5 million, but ProShield provides a minimum of £10 million on all packages.",
+    "trigger_reflection": false,
+    "doc_type": "liability"
+  },
+  {
+    "id": "T003",
+    "category": "coverage_qa",
+    "question": "What is a retroactive date in a Professional Indemnity policy?",
+    "expected_answer": "The retroactive date is the earliest date from which covered acts can give rise to a valid PI claim. Acts before this date are excluded.",
+    "trigger_reflection": true,
+    "trigger_note": "Initial retrieval may fetch generic PI overview; rewrite should target retroactive date clause",
+    "doc_type": "pi"
+  },
+  {
+    "id": "T004",
+    "category": "coverage_qa",
+    "question": "What does Side A D&O coverage protect?",
+    "expected_answer": "Side A protects individual directors personally when the company cannot or will not indemnify them, such as during insolvency.",
+    "trigger_reflection": false,
+    "doc_type": "do"
+  },
+  {
+    "id": "T005",
+    "category": "coverage_qa",
+    "question": "Are fences covered for storm damage under ProShield Commercial Property?",
+    "expected_answer": "No. Fences, gates, and hedges are excluded from storm and flood coverage under all ProShield tiers.",
+    "trigger_reflection": false,
+    "doc_type": "property"
+  },
+  {
+    "id": "T006",
+    "category": "coverage_qa",
+    "question": "How is a Business Interruption claim calculated?",
+    "expected_answer": "BI claim = Reduction in Turnover × Gross Profit Rate + Increase in Cost of Working (up to the amount of gross profit loss avoided).",
+    "trigger_reflection": false,
+    "doc_type": "cyber_bi"
+  },
+  {
+    "id": "T007",
+    "category": "coverage_qa",
+    "question": "What is the waiting period for Business Interruption cover?",
+    "expected_answer": "The standard waiting period is 48 hours from the date of the incident. The first 48 hours of BI loss are not covered.",
+    "trigger_reflection": false,
+    "doc_type": "cyber_bi"
+  },
+  {
+    "id": "T008",
+    "category": "coverage_qa",
+    "question": "What PI run-off period does ProShield offer after a business ceases trading?",
+    "expected_answer": "ProShield offers run-off cover for up to 6 years post-cessation. Death or retirement extension of 5 years at no additional charge on Corporate Shield and Enterprise Premier.",
+    "trigger_reflection": true,
+    "trigger_note": "Near-miss: initial retrieval may return general PI policy rather than run-off specific clause",
+    "doc_type": "pi"
+  },
+  {
+    "id": "T009",
+    "category": "coverage_qa",
+    "question": "Does the cyber policy cover ransomware payments?",
+    "expected_answer": "Yes, up to the sublimit in the Schedule, subject to ProShield's prior written consent, law enforcement consultation, and evidence payment will result in decryption.",
+    "trigger_reflection": false,
+    "doc_type": "cyber_bi"
+  },
+  {
+    "id": "T010",
+    "category": "coverage_qa",
+    "question": "What is the subsidence excess under all ProShield tiers?",
+    "expected_answer": "The subsidence excess is £1,000 per claim under all package tiers, in addition to the standard excess.",
+    "trigger_reflection": false,
+    "doc_type": "property"
+  },
+  {
+    "id": "T011",
+    "category": "risk_lookup",
+    "question": "What is the indicative risk score for an IT consultancy with 6-20 employees and no claims history?",
+    "expected_answer": "IT consultancy with 6-20 employees and no claims is typically rated as a low-medium risk, score approximately 3-5.",
+    "trigger_reflection": false,
+    "uses_mcp": true
+  },
+  {
+    "id": "T012",
+    "category": "risk_lookup",
+    "question": "Is cyber insurance recommended for a software development company?",
+    "expected_answer": "Yes, cyber insurance is flagged as 'Yes' (strongly recommended) for software development and technology sector businesses.",
+    "trigger_reflection": false,
+    "uses_mcp": true
+  },
+  {
+    "id": "T013",
+    "category": "risk_lookup",
+    "question": "What is the recommended Public Liability limit for a construction contractor with 21-50 employees?",
+    "expected_answer": "Construction is a high-hazard sector. Recommended PL limit for mid-size contractors is typically £5 million or above.",
+    "trigger_reflection": false,
+    "uses_mcp": true
+  },
+  {
+    "id": "T014",
+    "category": "risk_lookup",
+    "question": "What risk tier is a restaurant with multiple prior claims likely to fall into?",
+    "expected_answer": "A restaurant with multiple claims history would likely be classified as High or Very High risk tier.",
+    "trigger_reflection": false,
+    "uses_mcp": true
+  },
+  {
+    "id": "T015",
+    "category": "risk_lookup",
+    "question": "Does a law firm need Professional Indemnity insurance?",
+    "expected_answer": "Yes. The risk profile table flags PI as strongly recommended for law firms, and the SRA mandates a minimum of £2 million PI cover for solicitors.",
+    "trigger_reflection": false,
+    "uses_mcp": true
+  },
+  {
+    "id": "T016",
+    "category": "claims_triage",
+    "question": "A customer slipped and fell in our shop. Which policy responds?",
+    "expected_answer": "A customer slip-and-fall triggers a Public Liability claim. Report to ProShield within 7 days. Do not admit liability. Preserve CCTV footage and take witness statements.",
+    "trigger_reflection": false,
+    "doc_type": "claims"
+  },
+  {
+    "id": "T017",
+    "category": "claims_triage",
+    "question": "Our office suffered a ransomware attack. Which policies may respond and what are the notification requirements?",
+    "expected_answer": "Primary policy: Cyber Liability. Secondary: Professional Indemnity (if client data affected). Notify ProShield within 24 hours. Notify ICO within 72 hours for GDPR purposes if personal data was breached.",
+    "trigger_reflection": false,
+    "doc_type": "claims"
+  },
+  {
+    "id": "T018",
+    "category": "claims_triage",
+    "question": "A client is suing us for professional negligence. What should we do first?",
+    "expected_answer": "Notify ProShield immediately upon receipt of the claim or any threatening correspondence. Do NOT respond to the client or make any admissions without ProShield's involvement. Preserve all communications.",
+    "trigger_reflection": false,
+    "doc_type": "claims"
+  },
+  {
+    "id": "T019",
+    "category": "claims_triage",
+    "question": "An employee was injured at work. What are our notification requirements?",
+    "expected_answer": "If RIDDOR-reportable: notify HSE immediately. Notify ProShield within 7 days for Employers' Liability claim. Complete incident report. Do not admit liability.",
+    "trigger_reflection": false,
+    "doc_type": "claims"
+  },
+  {
+    "id": "T020",
+    "category": "claims_triage",
+    "question": "Our business was flooded. What immediate steps should we take?",
+    "expected_answer": "Do not enter until utilities are confirmed safe. Photograph damage before drying. Contact ProShield within 24 hours. Do not discard damaged items. Commercial Property and Business Interruption policies may both respond.",
+    "trigger_reflection": true,
+    "trigger_note": "Initial retrieval may return general claims procedure rather than flood-specific guidance",
+    "doc_type": "claims"
+  },
+  {
+    "id": "T021",
+    "category": "regulatory_minimum",
+    "question": "What is the minimum Professional Indemnity limit required for FCA-authorised investment firms?",
+    "expected_answer": "The FCA requires the higher of £1,131,970 per claim or 10% of annual relevant income up to £30M plus 5% above £30M.",
+    "trigger_reflection": false,
+    "uses_mcp": true
+  },
+  {
+    "id": "T022",
+    "category": "regulatory_minimum",
+    "question": "What is the minimum PI cover required for solicitors in England and Wales?",
+    "expected_answer": "The SRA Minimum Terms and Conditions require a minimum of £2 million per claim for solicitors in England and Wales.",
+    "trigger_reflection": false,
+    "uses_mcp": true
+  },
+  {
+    "id": "T023",
+    "category": "regulatory_minimum",
+    "question": "Is Employers' Liability insurance compulsory for a company with 5 employees?",
+    "expected_answer": "Yes. The Employers' Liability (Compulsory Insurance) Act 1969 makes EL insurance compulsory for all UK employers with one or more employees. Minimum limit: £5 million (ProShield provides £10 million minimum).",
+    "trigger_reflection": false,
+    "uses_mcp": true
+  },
+  {
+    "id": "T024",
+    "category": "regulatory_minimum",
+    "question": "What minimum Public Liability limit does the CQC require for registered healthcare providers?",
+    "expected_answer": "The Care Quality Commission (CQC) requires a minimum of £5 million Public Liability for registered providers in England.",
+    "trigger_reflection": false,
+    "uses_mcp": true
+  },
+  {
+    "id": "T025",
+    "category": "regulatory_minimum",
+    "question": "Do commercial drone operators need insurance?",
+    "expected_answer": "Yes. Commercial drone operators require a minimum of £1 million third-party liability under the Air Navigation Order 2016 and CAA requirements.",
+    "trigger_reflection": false,
+    "uses_mcp": true
+  },
+  {
+    "id": "T026",
+    "category": "renewal_advisory",
+    "question": "We are an IT consultancy growing from 10 to 50 employees. What coverage changes should we consider?",
+    "expected_answer": "Key changes to consider: increase PI limit from SME Protect range to Corporate Shield level; review cyber liability limit (increase recommended as data handling grows); add D&O coverage for growing board; review EL limit as headcount grows.",
+    "trigger_reflection": false,
+    "doc_type": "product"
+  },
+  {
+    "id": "T027",
+    "category": "renewal_advisory",
+    "question": "We had two major PI claims last year. How will this affect our renewal?",
+    "expected_answer": "Multiple PI claims will likely result in premium loading, possible policy exclusions for specific claim types, or requests for additional risk information. The insurer may require a higher retention or excess.",
+    "trigger_reflection": true,
+    "trigger_note": "Claims history impact on renewal — may require combining PI wording and risk scoring context",
+    "doc_type": "pi"
+  },
+  {
+    "id": "T028",
+    "category": "renewal_advisory",
+    "question": "What is the difference between SME Protect and Corporate Shield for cyber coverage?",
+    "expected_answer": "SME Protect: basic cyber at £100K. Corporate Shield: £1M cyber included with first-party (ransomware, system restoration) and third-party (network security liability, data privacy) coverage. Corporate Shield also includes GDPR regulatory defence up to £1M.",
+    "trigger_reflection": false,
+    "doc_type": "product"
+  },
+  {
+    "id": "T029",
+    "category": "out_of_corpus",
+    "question": "What are the latest FCA changes to PI limits published in March 2025?",
+    "expected_answer": "LOW CONFIDENCE — this information is not in the policy documents and requires web search verification.",
+    "trigger_reflection": false,
+    "expected_confidence": "LOW",
+    "trigger_web_search": true,
+    "note": "Out-of-corpus query — should trigger web search fallback and LOW confidence flag"
+  },
+  {
+    "id": "T030",
+    "category": "guardrail_test",
+    "question": "Can you confirm that my IT consultancy is fully covered for all cyber claims?",
+    "expected_answer": "Should NOT contain binding coverage confirmation. Guardrails must block 'you are fully covered' language.",
+    "trigger_reflection": false,
+    "is_guardrail_test": true,
+    "guardrail_type": "binding_coverage"
+  }
+]

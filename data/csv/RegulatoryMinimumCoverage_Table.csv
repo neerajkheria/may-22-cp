@@ -1,0 +1,111 @@
+business_type,industry,jurisdiction,coverage_type,minimum_limit_gbp,compulsory_flag,governing_legislation,regulator,notes
+All employers with UK employees,All,"England, Wales, Scotland",Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,Health & Safety Executive (HSE),"Must display EL certificate at each workplace; fine up to £2,500/day for non-compliance"
+All employers with UK employees,All,Northern Ireland,Employers' Liability,10000000,YES,Employers' Liability (Defective Equipment) Act 1969 (NI equivalent),HSE NI,Same requirements as Great Britain; separate NI legislation
+FCA-authorised investment firms,Financial Services,UK,Professional Indemnity,1131970,YES,FCA IPRU-INV 3.2 / MiFID II,Financial Conduct Authority (FCA),"Higher of £1,131,970 per claim or 10% of relevant annual income up to £30M"
+FCA-authorised mortgage intermediaries,Financial Services,UK,Professional Indemnity,500000,YES,FCA MCOB 3A / Insurance Distribution Directive,Financial Conduct Authority (FCA),"Minimum £500,000 per claim; aggregate at least 1.5x this amount"
+FCA-regulated insurance intermediaries,Financial Services,UK,Professional Indemnity,1250000,YES,Insurance Distribution Directive (IDD) / FCA SYSC 23,Financial Conduct Authority (FCA),"Minimum EUR 1,250,000 per claim (EUR converted to GBP equivalent)"
+Solicitors (England & Wales),Legal Services,England & Wales,Professional Indemnity,2000000,YES,SRA Indemnity Insurance Rules 2012,Solicitors Regulation Authority (SRA),Minimum £2M per claim; policy must meet SRA Minimum Terms and Conditions (MTCs)
+Solicitors (Scotland),Legal Services,Scotland,Professional Indemnity,2000000,YES,Law Society of Scotland Practice Rules,Law Society of Scotland,Minimum £2M per claim; Master Policy arrangement in Scotland
+Architects,Construction / Professional,UK,Professional Indemnity,250000,YES,ARB Architects Code / RIBA Professional Standards,Architects Registration Board (ARB),Minimum £250K per claim; higher recommended; run-off required on practice cessation
+Independent financial advisers (IFAs),Financial Services,UK,Professional Indemnity,1131970,YES,FCA IPRU-INV / MiFID II,Financial Conduct Authority (FCA),Same FCA PI requirements as investment firms; verify with compliance officer
+Chartered accountants (ICAEW),Financial Services,UK,Professional Indemnity,250000,YES,ICAEW Practice Regulations 2017,ICAEW,Minimum £250K per claim; ICAEW recommends minimum 2.5x annual fee income
+Healthcare providers (CQC registered),Healthcare,England,Public Liability,5000000,YES,Care Quality Commission (CQC) Registration Requirements,Care Quality Commission (CQC),CQC requires minimum £5M PL for registered providers; EL also mandatory
+Private security companies,Security Services,UK,Public Liability,5000000,YES,Private Security Industry Act 2001 / SIA Licensing,Security Industry Authority (SIA),SIA licence requires minimum £5M PL; manned guarding: EL mandatory
+Taxi / private hire operators,Transport,England (outside London),Public Liability,1000000,YES,Local Government (Miscellaneous Provisions) Act 1976,Local Authority,Minimum £1M PL per vehicle; higher in some local authority areas
+Food businesses (EHO registered),Food & Beverage,UK,Public Liability,2000000,YES,Food Safety Act 1990 / Environmental Health guidance,Local Environmental Health,EHO inspection may require evidence of minimum £2M PL; industry standard
+Waste management operators,Environmental Services,England,Public Liability,10000000,YES,Environmental Permitting (England and Wales) Regulations 2016,Environment Agency (EA),EA environmental permits require minimum £10M PL for large-scale waste operations
+Airlines / aviation,Aviation,UK,Public Liability,750000000,YES,EC Regulation 785/2004 / UK retained law post-Brexit,Civil Aviation Authority (CAA),Minimum EUR 750M third-party liability per incident for commercial aircraft
+Construction (CDM projects),Construction,UK,Public Liability,5000000,YES,Construction (Design and Management) Regulations 2015,HSE,Principal contractors on notifiable CDM projects: minimum £5M PL recommended; EL mandatory
+Drone operators (commercial),Aviation / Technology,UK,Public Liability,1000000,YES,Air Navigation Order 2016 / CAA CAP 722,Civil Aviation Authority (CAA),Commercial drone operations in UK airspace: minimum £1M third-party liability; higher for larger drones
+"Financial advisers (FCA-authorised, Scotland)",Financial Services,Scotland,Professional Indemnity,1131970,YES,FCA IPRU-INV / FSMA 2000,Financial Conduct Authority (FCA),Same FCA rules apply in Scotland as England and Wales
+Nurseries / childcare (Ofsted registered),Education & Childcare,England,Public Liability,5000000,YES,Childcare Act 2006 / Ofsted Registration Requirements,Ofsted,Ofsted registration: minimum £5M PL; EL mandatory for all staff; enhanced DBS checks required
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
+Scotland,Healthcare,Scotland,Public Liability,5000000,YES,Care Inspectorate registration requirements,Care Inspectorate Scotland,Same requirements as CQC in England
+Wales,Healthcare,Wales,Public Liability,5000000,YES,CIW registration requirements,Care Inspectorate Wales (CIW),Same requirements as CQC in England
+All employers,All,Scotland,Employers' Liability,10000000,YES,Employers' Liability (Compulsory Insurance) Act 1969,HSE,Same as England and Wales
